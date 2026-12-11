@@ -60,7 +60,7 @@
 
 Маршрутизацией запросов между шардами занимается специальный слой — **Routing Proxy / API Gateway** (например, PgBouncer, Citus или логика на уровне бэкенда).
 
-
+<img width="747" height="784" alt="изображение" src="https://github.com/user-attachments/assets/fd6b6492-441a-4ddd-ae58-4ad8149a8f06" />
 
 ### 4. Режимы работы серверов
 
